@@ -2,6 +2,17 @@
 
 A quiet system for reflection, not productivity.
 
+## When to use Kairoseed
+
+Use this system when:
+- You feel mentally overloaded or unclear
+- You are stuck in thought loops or pressure
+- You need to slow down without losing direction
+
+Kairoseed is not for doing more.
+
+It is for returning to clarity before action.
+
 ## Philosophy
 
 - Favor restraint over expansion
