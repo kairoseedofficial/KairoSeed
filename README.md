@@ -38,3 +38,22 @@ streamlit run ui/app.py
 This system does not optimize for output, speed, or engagement.
 
 Silence is a valid outcome.
+
+## First Experience
+
+When you open Kairoseed:
+
+1. You are not given tasks  
+2. You are not asked to optimize  
+3. You are invited to pause  
+
+The system begins with a Selah Check:
+- A simple prompt
+- No pressure to respond perfectly
+- No requirement to act
+
+From there, the system gently surfaces patterns over time through journaling and observation.
+
+There is no forced outcome.
+
+Only clarity, if it comes.
